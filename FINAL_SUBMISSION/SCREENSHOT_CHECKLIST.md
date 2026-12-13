@@ -1,6 +1,6 @@
 # Genuine screenshot checklist
 
-No screenshot is included in this package. On 2026-12-14, the Windows UI capture helper failed twice while recapturing Chrome, and no screenshot file was saved. Capture these yourself on the Windows laptop only after running the current local build. Keep the original files unedited; do not create screenshots of tests or cloud resources that were not run.
+No screenshot is included in this package. On 2026-12-14, the Windows UI capture helper failed twice while recapturing Chrome. A headless Chrome capture also failed because its graphics process was unusable; a software-rendering retry hung and was stopped. No screenshot file was saved. Capture these yourself on the Windows laptop only after running the current local build. Keep the original files unedited; do not create screenshots of tests or cloud resources that were not run.
 
 Suggested folder: `FINAL_SUBMISSION/evidence/` (create it locally).
 

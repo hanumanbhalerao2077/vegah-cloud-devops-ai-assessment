@@ -1,5 +1,7 @@
 # VEGAH Round 2 — Submission Package
 
+Published repository: [github.com/hanumanbhalerao2077/vegah-cloud-devops-ai-assessment](https://github.com/hanumanbhalerao2077/vegah-cloud-devops-ai-assessment) (`main`). Initial uploaded commit `26e1e1ab6fc08675df2db8ae55ec253951c37332` is preserved in history; publication details and follow-up changes are in [the publication record](GITHUB_PUBLISHING_INSTRUCTIONS.md).
+
 This local package contains assessment artifacts, a working local incident-analysis application, a mocked EKS maintenance workflow, infrastructure/container examples and SAP technical notes. It contains no cloud credentials and does not deploy to AWS/Azure/EKS or SAP.
 
 **For HR, submit the complete workspace root folder** (`vegah-cloud-devops-ai-assessment`), because the task source folders sit alongside `FINAL_SUBMISSION/`. This folder contains the index and summary documents; it is not a standalone archive.
@@ -53,5 +55,5 @@ Run the script from PowerShell at the repository root. Test results and unavaila
 - **Simulated:** EKS node maintenance workflow; AWS/Azure configs and SAP architecture are not applied/executed.
 - **Unverified:** remaining personal contribution claims in the resume. Self-assessment ratings are provisional and not finalized.
 
-No GitHub repository was modified or pushed. Do not represent this locally authored assessment prototype as prior internship work.
+The project is published on GitHub. Do not represent this locally authored assessment prototype as prior internship work.
 

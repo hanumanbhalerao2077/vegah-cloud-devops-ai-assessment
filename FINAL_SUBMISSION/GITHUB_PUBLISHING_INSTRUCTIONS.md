@@ -1,55 +1,23 @@
-# GitHub publishing status and next steps
+# GitHub publication record
 
-The complete assessment workspace is prepared locally and committed. **No remote repository was created or modified, and nothing was pushed.** The local commit contains all 64 relevant project files, including the refreshed ZIP. The Git author email uses the GitHub no-reply form to avoid placing a personal email address in commit metadata.
+The complete VEGAH assessment workspace was published to [github.com/hanumanbhalerao2077/vegah-cloud-devops-ai-assessment](https://github.com/hanumanbhalerao2077/vegah-cloud-devops-ai-assessment).
 
-The security check was a basic pattern scan (zero matches for common AWS keys, private key headers, and credential assignments), not a comprehensive review. No screenshot files are included. The project includes candidate assessment information and should be reviewed before public release.
+- **Visibility:** Public
+- **Default branch:** `main`
+- **Initial uploaded commit:** `26e1e1ab6fc08675df2db8ae55ec253951c37332` (the user's existing commit, preserved)
+- **Initial upload contents:** 64 files; GitHub's recursive tree and `git ls-remote` both confirmed the commit and branch after the push.
+- **Repository creation:** The authenticated repository check returned 404 before creation. The empty repository was created under the candidate's account; no existing repository content was overwritten.
+- **Local remote:** `origin` points to the repository URL above. The local branch tracks `origin/main`.
 
-## Why publishing stopped
+The documentation was then updated to record actual publication status and the screenshot attempt. Those edits are being preserved as a follow-up commit; the initial user-specified commit remains in history.
 
-- GitHub CLI (`gh`) is not installed.
-- No Git remote is configured.
-- The environment could not reach `github.com:443`, so repository existence, authentication, remote contents and push permissions could not be verified.
-- No GitHub integration is connected in this session.
+## Screenshots
 
-## Sign in from Windows
+No screenshots are included. The Windows UI capture helper had failed twice earlier. A later headless Chrome attempt failed when the graphics process became unusable; a second software-rendering attempt hung and was stopped. No screenshot file was produced or fabricated. The application uses synthetic local data. See [the genuine screenshot checklist](SCREENSHOT_CHECKLIST.md) for the remaining capture guidance.
 
-In a normal PowerShell session with network access, install GitHub CLI if needed and authenticate through the browser:
+## Reproducibility and authenticity
 
-```powershell
-winget install --id GitHub.cli -e
-# Open a new PowerShell after installation
-gh auth login --hostname github.com --git-protocol https --web
-gh auth status
-```
-
-Complete the browser authorization on GitHub. Do not paste a password or token into chat.
-
-## Check the destination before publishing
-
-```powershell
-Set-Location (Join-Path $env:USERPROFILE 'Documents\ChatGPT\vegah-cloud-devops-ai-assessment')
-gh repo view hanumanbhalerao2077/vegah-cloud-devops-ai-assessment --json nameWithOwner,visibility,url
-```
-
-If the repository exists, inspect its files and commit history before connecting it. Do not overwrite a non-empty or unrelated repository. If it does not exist, create it only after reviewing the workspace and confirming the visibility you want:
-
-```powershell
-gh repo create hanumanbhalerao2077/vegah-cloud-devops-ai-assessment --public --description "Complete Cloud, DevOps, Kubernetes, Terraform, Python Automation and AI-powered SAP Operations Assessment Project."
-```
-
-Then add the remote and push the prepared local commit to the repository's `main` branch:
-
-```powershell
-git remote add origin https://github.com/hanumanbhalerao2077/vegah-cloud-devops-ai-assessment.git
-git push -u origin HEAD:main
-```
-
-If the repository already exists with content, stop before pushing and review/reconcile its history; do not force-push. After successful push, verify the remote URL, branch, commit and README rendering:
-
-```powershell
-git remote -v
-git ls-remote --heads origin
-gh repo view hanumanbhalerao2077/vegah-cloud-devops-ai-assessment --web
-```
-
-The current local commit is ready to push, but remote publication remains unverified until those commands succeed.
+- The local test suite passed 25 tests before publication. Docker runtime, Kubernetes cluster operations, cloud deployments and SAP operations remain unverified or intentionally not performed, as detailed in [TEST_RESULTS.md](TEST_RESULTS.md).
+- The self-assessment's ratings are provisional, and repository contents are static evidence only; they do not prove personal authorship or prior execution.
+- A basic local secret-pattern scan found no matches for common AWS access keys, private-key headers or credential assignments. This is a limited automated scan, not a full security audit.
+- GitHub authentication was completed using the official device authorization flow. No password or token was shared in chat.

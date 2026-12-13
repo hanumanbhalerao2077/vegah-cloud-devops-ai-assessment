@@ -1,6 +1,6 @@
 # VEGAH Round 2 Practical Assessment
 
-This workspace contains the seven-task assessment preparation package. Work prioritizes local/free and reproducible evidence. Review `FINAL_SUBMISSION/FINAL_COMPLETION_REPORT.md` for current status and exact remaining laptop actions, `FINAL_SUBMISSION/README.md` for submission entry points and `FINAL_SUBMISSION/COMPLETION_MATRIX.md` for task status.
+This workspace contains the seven-task assessment package. Work prioritizes local/free and reproducible evidence. The complete project is published at [github.com/hanumanbhalerao2077/vegah-cloud-devops-ai-assessment](https://github.com/hanumanbhalerao2077/vegah-cloud-devops-ai-assessment). Review `FINAL_SUBMISSION/FINAL_COMPLETION_REPORT.md` for current status, `FINAL_SUBMISSION/README.md` for submission entry points and `FINAL_SUBMISSION/COMPLETION_MATRIX.md` for task status.
 
 ## Quick start: working incident analyzer
 
@@ -41,4 +41,4 @@ Current final status and exact manual actions: [FINAL_COMPLETION_REPORT.md](FINA
 - **Simulated:** EKS maintenance and all un-applied cloud/SAP designs.
 - **Tested here:** only commands/results recorded in `FINAL_SUBMISSION/TEST_RESULTS.md`.
 - Self-assessment ratings are suggestions and remain **unfinalized** pending candidate verification.
-- No credentials, paid cloud resources or GitHub changes are included.
+- No credentials or paid cloud resources are included. GitHub publication details are documented in `FINAL_SUBMISSION/GITHUB_PUBLISHING_INSTRUCTIONS.md`.
