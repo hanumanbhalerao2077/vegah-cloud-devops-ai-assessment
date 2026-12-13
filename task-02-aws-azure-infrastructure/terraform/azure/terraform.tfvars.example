@@ -1,0 +1,5 @@
+location = "Central India"
+environment = "dev"
+storage_name_suffix = "assessment01"
+operator_object_id = ""
+admin_ssh_public_key = "ssh-ed25519 AAAA... replace-with-your-public-key"

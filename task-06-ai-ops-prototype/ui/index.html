@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>VEGAH Ops Lab | Incident Review</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="VEGAH Operations Lab home"><span class="brand-mark">V</span><span>VEGAH <small>OPERATIONS LAB</small></span></a>
+    <div class="environment"><span class="live-dot"></span> LOCAL DEMO <span class="divider">·</span> READ ONLY</div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">SYNTHETIC SAP OPERATIONS</div>
+      <h1>Incident review</h1>
+      <p>Review incoming signals, correlated incidents and operator guidance. This lab analyzes fictional data only; it does not connect to SAP or execute remediation.</p>
+      <div class="actions">
+        <button id="analyze-button" class="button primary" type="button"><span aria-hidden="true">▶</span> Analyze sample events</button>
+        <button id="refresh-button" class="button secondary" type="button">Refresh</button>
+        <a class="button secondary" href="/api/export/itsm.json" download="vegah-itsm-incidents.json">Export ITSM JSON</a>
+        <button id="audit-button" class="button text-button" type="button" aria-expanded="false">Show audit log</button>
+      </div>
+      <p id="status" class="status" role="status" aria-live="polite">Loading incident summary…</p>
+    </section>
+
+    <section class="metrics" aria-label="Incident summary">
+      <article class="metric"><span class="metric-label">OPEN INCIDENTS</span><strong id="metric-open">—</strong><span class="metric-foot">Requires operator review</span></article>
+      <article class="metric"><span class="metric-label">HIGH / CRITICAL</span><strong id="metric-severe">—</strong><span class="metric-foot">Rule-based priority</span></article>
+      <article class="metric"><span class="metric-label">OBSERVATIONS</span><strong id="metric-events">—</strong><span class="metric-foot">Ingested synthetic events</span></article>
+      <article class="metric"><span class="metric-label">CORRELATED GROUPS</span><strong id="metric-correlated">—</strong><span class="metric-foot">Repeated symptom signatures</span></article>
+    </section>
+
+    <section id="audit-panel" class="audit-panel" hidden>
+      <div class="section-heading"><div><div class="eyebrow">TRACEABILITY</div><h2>Audit log</h2></div></div>
+      <div id="audit-list" class="audit-list"></div>
+    </section>
+
+    <section class="incidents-section">
+      <div class="section-heading">
+        <div><div class="eyebrow">TRIAGE QUEUE</div><h2>Incidents <span id="incident-count" class="count">0</span></h2></div>
+        <label class="search"><span class="sr-only">Filter incidents</span><input id="search" type="search" placeholder="Filter by system, category or text…"></label>
+      </div>
+      <div id="incidents" class="incident-list" aria-live="polite"></div>
+    </section>
+
+    <footer><strong>Interpretation:</strong> Evidence records what the synthetic input reported. Root-cause text is a hypothesis, not a confirmed diagnosis. Confirm impact and safe next steps before acting.</footer>
+  </main>
+</body>
+</html>

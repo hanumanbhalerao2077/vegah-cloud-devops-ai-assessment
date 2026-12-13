@@ -1,0 +1,7 @@
+[
+  {"source":"sap_log","system":"S4D","timestamp":"2026-12-12T09:12:00Z","message":"Dispatcher reports HANA connection refused; instance startup incomplete"},
+  {"source":"monitoring_alert","system":"S4D","timestamp":"2026-12-12T09:13:00Z","message":"HANA connection refused; application availability check failed"},
+  {"source":"failed_job","system":"S4D","timestamp":"2026-12-12T09:20:00Z","message":"Background job terminated after database connection timeout","job":"Z_SYNTH_BILLING_001"},
+  {"source":"monitoring_alert","system":"S4Q","timestamp":"2026-12-12T10:05:00Z","message":"Filesystem space threshold exceeded; filesystem 92 percent used"},
+  {"source":"sap_log","system":"S4P","timestamp":"2026-12-12T10:30:00Z","message":"TLS certificate validation error while calling integration endpoint"}
+]
