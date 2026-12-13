@@ -57,7 +57,7 @@
 - Added `task-07-submission-live-defense/README.md` as the Task 7 entry point.
 - Final Markdown link scan checked 28 Markdown files and found 0 broken local targets.
 - No screenshots were saved. The Windows UI capture helper failed twice; a headless Chrome attempt also failed because the graphics process was unusable. No screenshot is fabricated.
-- Published the complete local repository after authenticated verification: GitHub account `hanumanbhalerao2077`, public repository, default branch `main`. The initial upload preserved the user's commit `26e1e1ab6fc08675df2db8ae55ec253951c37332`; GitHub’s recursive tree reported 64 files, and the remote branch pointed to that exact SHA. This report and publication record are subsequently being added in a follow-up commit.
+- Published the complete local repository after authenticated verification: GitHub account `hanumanbhalerao2077`, public repository, default branch `main`. The initial upload preserved the user's commit `26e1e1ab6fc08675df2db8ae55ec253951c37332`; GitHub’s recursive tree reported 64 files, and the remote branch pointed to that exact SHA. Publication-status corrections and the refreshed ZIP were added in follow-up commit `eecf4adf0c11cc44c064126c66cd655da1f76fb8`, which was pushed as a fast-forward.
 - The specifically named `vegah sap ai -direct` folder was not found in the workspace, Documents/ChatGPT tree, or searched user directories. A separate local app on port 8001 identified itself as `vegah-sap-ai-prototype` and served synthetic health/metrics/incidents/audit responses, but its source directory was not found; it is not counted as verified Task 6 source or evidence.
 
 ## Code review and security notes

@@ -9,7 +9,7 @@ The complete VEGAH assessment workspace was published to [github.com/hanumanbhal
 - **Repository creation:** The authenticated repository check returned 404 before creation. The empty repository was created under the candidate's account; no existing repository content was overwritten.
 - **Local remote:** `origin` points to the repository URL above. The local branch tracks `origin/main`.
 
-The documentation was then updated to record actual publication status and the screenshot attempt. Those edits are being preserved as a follow-up commit; the initial user-specified commit remains in history.
+The publication-status documentation and refreshed ZIP were added in follow-up commit `eecf4adf0c11cc44c064126c66cd655da1f76fb8` and pushed as a fast-forward. The initial user-specified commit remains in history.
 
 ## Screenshots
 
